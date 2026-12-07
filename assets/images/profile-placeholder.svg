@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="DT">
+  <!-- Temporary profile image (initials). Replace by setting "photo" in data/profile.json.
+       The background is transparent: the sidebar frame (style.css, .profile-photo) supplies the
+       card color of the current theme. #c0602c is readable on both (about 3.9:1). -->
+  <text x="240" y="244" text-anchor="middle" dominant-baseline="middle"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+        font-size="150" font-weight="500" letter-spacing="6" fill="#c0602c">DT</text>
+</svg>

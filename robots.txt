@@ -1,0 +1,6 @@
+# All public pages may be indexed. Private drafts are never uploaded, so
+# nothing needs to be hidden here (robots.txt does not protect anything).
+User-agent: *
+Allow: /
+
+Sitemap: https://danilotedesco.github.io/sitemap.xml
